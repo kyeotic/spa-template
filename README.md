@@ -1,2 +1,2 @@
-# deno-spa-template
-A Deno Deploy Single Page Application Template (No Backend)
+# spa-template
+A Single Page Application Template (No Backend)
