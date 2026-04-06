@@ -1,4 +1,4 @@
-import { ErrorBoundary, JSX, onMount, ParentProps } from 'solid-js'
+import { ErrorBoundary, JSX, ParentProps } from 'solid-js'
 import { MODAL_ROOT_ID } from '../components/Modal/Modal'
 import { Toaster } from 'solid-toast'
 
