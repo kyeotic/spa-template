@@ -13,6 +13,10 @@ variable "region" {
   default = "us-west-2"
 }
 
+variable "project_name" {
+  default = "APP_NAME"
+}
+
 variable "domain_name" {
   default = "APP_NAME.kye.dev"
 }
